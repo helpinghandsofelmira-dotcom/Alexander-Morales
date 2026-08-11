@@ -1,0 +1,6 @@
+{
+  "name": "Helping Hands of Elmira",
+  "description": "Compassionate non-medical home care, companion care, and community support services in Elmira NY and the Southern Tier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
